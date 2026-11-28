@@ -1,0 +1,57 @@
+No contracts to compile
+
+Running Solidity tests
+
+
+Running Mocha tests
+
+
+  RoomBooking
+    ✔ starts with the deployer as coordinator and empty pages
+    ✔ creates a slot, returns its fields and emits SlotCreated
+    ✔ rejects publication and closure by a participant
+    ✔ rejects unknown rooms, partial hours and dates outside the window
+    ✔ prevents duplicate room and hour even after closing the slot
+    ✔ reserves a free slot, stores its holder and emits BookingChanged
+    ✔ rejects a second claimant and a double submission
+    ✔ rejects two rooms at the same hour for one address
+    ✔ rejects cancellation by anyone except the current holder
+    ✔ cancels, releases the hour and lets the next participant reserve
+    ✔ maintains the account index after removing a middle reservation
+    ✔ closes an empty slot and forbids booking or closing it again
+    ✔ rejects closing an occupied slot
+    ✔ disallows actions at or after the start time
+    ✔ bounds page size and handles empty pages and unknown identifiers
+
+
+  15 passing (91ms)
+
+
+15 passing (15 mocha)
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                          Gas Usage Statistics                          ║
+╚════════════════════════════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════════════╗
+║ contracts/RoomBooking.sol:RoomBooking                                  ║
+╟─────────────────┬─────────┬─────────┬─────────┬─────────┬──────────────╢
+║ Function name   │ Min     │ Average │ Median  │ Max     │ #calls       ║
+╟─────────────────┼─────────┼─────────┼─────────┼─────────┼──────────────╢
+║ book            │ 105567  │ 117836  │ 122667  │ 122667  │ 13           ║
+║ cancel          │ 43366   │ 47650   │ 45606   │ 53979   │ 3            ║
+║ closeSlot       │ 52821   │ 52821   │ 52821   │ 52821   │ 2            ║
+║ createSlot      │ 96467   │ 107582  │ 113567  │ 113567  │ 20           ║
+║ getAccountSlots │ 24827   │ 33875   │ 34580   │ 42218   │ 3            ║
+║ getCoordinator  │ 21302   │ 21302   │ 21302   │ 21302   │ 1            ║
+║ getSlot         │ 28811   │ 28811   │ 28811   │ 28811   │ 4            ║
+║ getSlots        │ 24203   │ 28230   │ 26919   │ 34881   │ 4            ║
+║ getSummary      │ 27590   │ 27590   │ 27590   │ 27590   │ 3            ║
+╟─────────────────┼─────────┼─────────┼─────────┼─────────┼──────────────╢
+║ Deployment      │ Min     │ Average │ Median  │ Max     │ #deployments ║
+╟─────────────────┼─────────┼─────────┼─────────┼─────────┼──────────────╢
+║                 │ 1039839 │ 1039839 │ 1039839 │ 1039839 │ 1            ║
+╟─────────────────┼─────────┼─────────┴─────────┴─────────┴──────────────╢
+║ Bytecode size   │ 4567    │                                            ║
+╚═════════════════╧═════════╧════════════════════════════════════════════╝
+
+

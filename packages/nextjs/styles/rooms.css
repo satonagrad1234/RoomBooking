@@ -1,0 +1,68 @@
+.rb-app {
+  --ink: #232a32;
+  --muted: #535f6b;
+  --border: #d5dbe1;
+  --accent: #2d5277;
+  color: var(--ink);
+  background: #f4f5f7;
+  font-family: system-ui, sans-serif;
+}
+.rb-width { width: min(1080px, calc(100% - 42px)); margin-inline: auto; }
+.rb-header { background: #fff; border-bottom: 1px solid var(--border); }
+.rb-bar { min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.rb-brand { color: var(--ink); font-size: 18px; font-weight: 650; text-decoration: none; }
+.rb-content { padding-block: 24px 38px; }
+.rb-intro { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
+.rb-intro h1 { margin: 0 0 7px; font-size: clamp(23px, 4vw, 29px); line-height: 1.2; font-weight: 650; }
+.rb-intro p { color: var(--muted); font-size: 13px; margin: 0; }
+.rb-intro p span { margin-inline: 5px; }
+.rb-summary { display: flex; flex-wrap: wrap; gap: 8px 17px; margin: 0; }
+.rb-summary div { min-width: 64px; border-left: 1px solid var(--border); padding-left: 10px; }
+.rb-summary dt { font-size: 12px; color: var(--muted); }
+.rb-summary dd { margin: 3px 0 0; font-size: 18px; font-weight: 620; }
+.rb-nav { display: flex; gap: 23px; margin-block: 17px; border-bottom: 1px solid var(--border); }
+.rb-nav a { color: var(--muted); font-size: 14px; padding-block: 9px; border-bottom: 2px solid transparent; text-decoration: none; }
+.rb-nav a[aria-current="page"] { color: var(--accent); border-color: var(--accent); font-weight: 650; }
+.rb-nav a:hover { color: var(--accent); }
+.rb-panel, .rb-message { background: #fff; border: 1px solid var(--border); border-radius: 4px; padding: 15px; margin-block: 12px; }
+.rb-panel h2 { font-size: 17px; font-weight: 650; margin: 0; }
+.rb-panel-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 9px; }
+.rb-note, .rb-filter { color: var(--muted); font-size: 13px; margin-block: 7px; }
+.rb-note code, .rb-message code { overflow-wrap: anywhere; font-size: 12px; }
+.rb-filter { display: flex; align-items: center; gap: 7px; }
+.rb-scroll { overflow-x: auto; }
+.rb-table { width: 100%; min-width: 615px; border-collapse: collapse; font-size: 14px; }
+.rb-table th { background: #f0f2f4; color: var(--muted); text-align: left; font-weight: 650; }
+.rb-table :is(td, th) { padding: 8px 10px; border-bottom: 1px solid var(--border); }
+.rb-table td small { display: block; color: var(--muted); font-size: 12px; }
+.rb-cell-action { width: 165px; }
+.rb-status { color: #575f68; font-size: 13px; }
+.rb-status.rb-free { color: #2e5a42; }
+.rb-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 10px; }
+.rb-form label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.rb-form :is(input, select), .rb-button {
+  min-height: 33px;
+  border: 1px solid #afb8c2;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--ink);
+  padding: 5px 9px;
+}
+.rb-button { cursor: pointer; font-weight: 560; font-size: 13px; }
+.rb-button:hover:not(:disabled) { background: #eaeff4; }
+.rb-primary { color: white; background: var(--accent); border-color: var(--accent); }
+.rb-primary:hover:not(:disabled) { background: #244662; }
+.rb-button:disabled { color: #5c626a; background: #f0f1f3; border-color: var(--border); cursor: default; }
+.rb-message { font-size: 14px; background: #f5f7f9; }
+.rb-message code { display: block; margin-top: 4px; }
+.rb-message.rb-done { background: #f2f7f2; color: #2a5138; border-color: #c6d8c8; }
+.rb-message.rb-error { background: #fbf3f3; color: #8c312c; border-color: #e3c8c5; }
+.rb-pages { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; color: var(--muted); font-size: 13px; }
+.rb-footer { border-top: 1px solid var(--border); color: var(--muted); padding-block: 12px 17px; font-size: 12px; }
+.rb-app :is(button, a, input, select, .rb-scroll):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 680px) {
+  .rb-width { width: calc(100% - 26px); }
+  .rb-intro { flex-direction: column; }
+  .rb-content { padding-top: 17px; }
+  .rb-nav { gap: 14px; }
+}

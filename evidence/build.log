@@ -1,0 +1,32 @@
+▲ Next.js 16.3.8 (Turbopack)
+✓ Running next.config.ts took 72ms
+
+  Creating an optimized production build ...
+/*! 🌼 daisyUI 5.7.47 */
+✓ Compiled successfully in 9.7s
+  Running TypeScript ...
+  Finished TypeScript in 8.3s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/9) ...
+  Generating static pages using 7 workers (2/9) 
+  Generating static pages using 7 workers (4/9) 
+  Generating static pages using 7 workers (6/9) 
+✓ Generating static pages using 7 workers (9/9) in 252ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /blockexplorer
+├   /blockexplorer/address/[address]
+│ └ ● /blockexplorer/address/0x0000000000000000000000000000000000000000
+├   /blockexplorer/transaction/[txHash]
+│ └ ● /blockexplorer/transaction/0x0000000000000000000000000000000000000000
+├ ○ /debug
+├ ○ /manage
+└ ○ /my
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
